@@ -2694,9 +2694,9 @@
   language  = {en}
 }
 
-@MISC{The_Economist2023-vd,
+@MISC{Economist2023-dv,
   title        = {Was your degree really worth it?},
-  author       = {{The Economist}},
+  author       = {{Economist}},
   journaltitle = {The Economist},
   publisher    = {The Economist},
   date         = {2023-04-03},
