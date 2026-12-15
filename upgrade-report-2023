@@ -2812,8 +2812,8 @@
                  MAY 2023;00\_TO READ;3\_Upgrade OCT 2023;AEC Cited Lit for
                  Jacqui;\_BibTex to MD
                  Git;llm-wiki-workflow;AEC\_learning\_theory\_2021-26;003\_Theoretical
-                 Framework;AEC;Workplace Learning;Thesis;Read;\_Cataloged;\_Mark
-                 Up;\_In ClickUp;git-lit}
+                 Framework;Bricklayer;AEC;Workplace
+                 Learning;Thesis;Read;\_Cataloged;\_Mark Up;\_In ClickUp;git-lit}
 }
 
 @ARTICLE{Jadallah2021-is,
@@ -2857,7 +2857,8 @@
                   MAY 2023;Journal Articles;3\_Upgrade OCT 2023;AEC Cited Lit
                   for Jacqui;\_BibTex to MD
                   Git;llm-wiki-workflow;AEC\_learning\_theory\_2021-26;003\_Theoretical
-                  Framework;AEC;Workplace Learning;\_Mark Up;\_Cataloged;git-lit}
+                  Framework;Bricklayer;AEC;Workplace Learning;\_Mark
+                  Up;\_Cataloged;git-lit}
 }
 
 @ARTICLE{Goulding2012-op,
@@ -4160,7 +4161,8 @@
   isbn      = {9780262110013},
   url       = {https://play.google.com/store/books/details?id=4lb-vQEACAAJ},
   keywords  = {2\_Upgrade MAY 2023;Construction 4-0;AEC Cited Lit for
-               Jacqui;\_BibTex to MD Git;llm-wiki-workflow;AEC;git-lit},
+               Jacqui;\_BibTex to MD
+               Git;llm-wiki-workflow;Bricklayer;AEC;git-lit},
   language  = {en}
 }
 
